@@ -1,0 +1,22 @@
+{
+  "name": "istanbul-kafeler",
+  "queries": ["kafe", "kahve dükkanı"],
+  "city": "İstanbul",
+  "areas": ["Kadıköy", "Beşiktaş", "Şişli", "Ataşehir", "Bakırköy"],
+  "maxPerQuery": 60,
+  "mode": "full",
+  "enrich": true,
+  "type": "cafe",
+  "strictType": false,
+  "language": "tr",
+  "region": "TR",
+  "filters": {
+    "minReviews": 10,
+    "website": "any",
+    "onlyOperational": true
+  },
+  "skipSeen": false,
+  "sort": "score",
+  "concurrency": 5,
+  "outDir": "output"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "letmereach",
+  "version": "0.1.0",
+  "description": "Google Maps (Places API New) ile işletme/müşteri bulma: arama, web sitesinden iletişim + LinkedIn çıkarma, CSV çıktı.",
+  "type": "module",
+  "bin": {
+    "letmereach": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "license": "MIT"
+}

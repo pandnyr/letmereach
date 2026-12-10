@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7FA98F" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7FA98F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadeLeft" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0B0B0D" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#0B0B0D" stop-opacity="0.92"/>
+      <stop offset="0.62" stop-color="#0B0B0D" stop-opacity="0"/>
+    </linearGradient>
+    <symbol id="pin" viewBox="0 0 24 32">
+      <path d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 32 12 32s12-11.2 12-20.1C24 5.3 18.6 0 12 0z"/>
+      <circle cx="12" cy="11.5" r="4.2" fill="#0B0B0D"/>
+    </symbol>
+  </defs>
+
+  <!-- zemin -->
+  <rect width="1280" height="400" fill="#0B0B0D"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+
+  <!-- harita: yollar ve bloklar -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
+    <path d="M560 400 C 640 300, 700 260, 820 230 S 1060 150, 1280 120" stroke-opacity="0.09" stroke-width="10"/>
+    <path d="M700 0 C 720 120, 760 200, 760 400" stroke-opacity="0.07" stroke-width="7"/>
+    <path d="M980 0 L 940 160 L 1010 400" stroke-opacity="0.07" stroke-width="7"/>
+    <path d="M600 90 L 1280 300" stroke-opacity="0.05" stroke-width="4"/>
+    <path d="M840 0 C 860 90, 900 120, 1280 40" stroke-opacity="0.05" stroke-width="4"/>
+    <path d="M620 320 L 1280 360" stroke-opacity="0.04" stroke-width="3"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity="0.025">
+    <rect x="780" y="60" width="120" height="70" rx="6"/>
+    <rect x="1040" y="190" width="150" height="80" rx="6"/>
+    <rect x="800" y="290" width="110" height="60" rx="6"/>
+    <rect x="1120" y="40" width="110" height="50" rx="6"/>
+  </g>
+
+  <!-- pinler -->
+  <g fill="#85858E" fill-opacity="0.55">
+    <use href="#pin" x="742" y="118" width="18" height="24"/>
+    <use href="#pin" x="1160" y="258" width="18" height="24"/>
+    <use href="#pin" x="905" y="300" width="18" height="24"/>
+    <use href="#pin" x="1210" y="96" width="18" height="24"/>
+    <use href="#pin" x="668" y="250" width="18" height="24"/>
+    <use href="#pin" x="1046" y="128" width="18" height="24"/>
+  </g>
+
+  <!-- secili pin + baglanti -->
+  <circle cx="872" cy="216" r="90" fill="url(#glow)"/>
+  <circle cx="872" cy="216" r="26" fill="none" stroke="#7FA98F" stroke-opacity="0.35"/>
+  <circle cx="872" cy="216" r="44" fill="none" stroke="#7FA98F" stroke-opacity="0.15"/>
+  <use href="#pin" x="857" y="174" width="30" height="40" fill="#7FA98F"/>
+  <path d="M890 196 C 930 170, 950 150, 980 138" fill="none" stroke="#7FA98F" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <circle cx="980" cy="138" r="3" fill="#7FA98F"/>
+
+  <!-- okunabilirlik icin sol tarafi karart -->
+  <rect width="1280" height="400" fill="url(#fadeLeft)"/>
+
+  <!-- lead karti -->
+  <g transform="translate(984 70)">
+    <rect width="252" height="164" rx="12" fill="#141417" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="18" y="32" font-family="Poppins, Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#D6D6DB">Kahve Durağı</text>
+    <text x="18" y="52" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#85858E">4.6 ★  ·  312 reviews</text>
+    <line x1="18" y1="66" x2="234" y2="66" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11">
+      <text x="18" y="88" fill="#85858E">email</text>
+      <text x="80" y="88" fill="#D6D6DB">hello@kahve.example</text>
+      <text x="18" y="108" fill="#85858E">linkedin</text>
+      <text x="80" y="108" fill="#D6D6DB">/company/kahve-duragi</text>
+      <text x="18" y="128" fill="#85858E">signals</text>
+      <text x="80" y="128" fill="#B5787A">instagram_yok, https_yok</text>
+    </g>
+    <rect x="18" y="140" width="66" height="16" rx="8" fill="#7FA98F" fill-opacity="0.14"/>
+    <text x="51" y="152" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#7FA98F">score 2</text>
+  </g>
+
+  <!-- sol: marka -->
+  <g transform="translate(72 0)">
+    <g transform="translate(0 112)">
+      <use href="#pin" x="0" y="0" width="30" height="40" fill="#7FA98F"/>
+    </g>
+    <text x="44" y="148" font-family="Poppins, Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-1.5" fill="#D6D6DB">letmereach</text>
+    <text x="0" y="196" font-family="Poppins, Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#85858E">Find businesses on Google Maps. Pull their contacts.</text>
+    <text x="0" y="224" font-family="Poppins, Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#85858E">Rank who needs you most.</text>
+
+    <g transform="translate(0 258)">
+      <rect width="468" height="38" rx="8" fill="#141417" stroke="#FFFFFF" stroke-opacity="0.07"/>
+      <text x="16" y="24" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#85858E">$ <tspan fill="#D6D6DB">letmereach search</tspan> <tspan fill="#7FA98F">"cafe"</tspan> --city Istanbul</text>
+    </g>
+
+    <g transform="translate(0 322)" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#85858E">
+      <text x="0" y="12" xml:space="preserve">Places API (New)   <tspan fill="#3A3A40">/</tspan>   emails + socials   <tspan fill="#3A3A40">/</tspan>   LinkedIn   <tspan fill="#3A3A40">/</tspan>   CSV</text>
+    </g>
+  </g>
+</svg>

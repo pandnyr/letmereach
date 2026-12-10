@@ -1,0 +1,16 @@
+{
+  "name": "ankara-sitesi-olmayan-kuaforler",
+  "queries": ["kuaför", "güzellik salonu"],
+  "city": "Ankara",
+  "areas": ["Çankaya", "Keçiören", "Yenimahalle"],
+  "maxPerQuery": 60,
+  "mode": "full",
+  "enrich": false,
+  "language": "tr",
+  "region": "TR",
+  "filters": {
+    "website": "none",
+    "minReviews": 5
+  },
+  "sort": "reviews"
+}
